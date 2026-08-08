@@ -9,17 +9,22 @@ Web Developer specializing in:
 - CSS3
 - Nodejs
 - Typescript
+- Next.js
 - Mongodb
+- Three.js
+- GSAP
+- Framer Motion
   
 ## Featured Projects
 
-🚀 AI Robotics Course
-🚀 AI Agency Website
+🚀 3D Nebulastudio Portfolio Website 
+🚀 CloscaDetox 3D Website 
+🚀 northbench Website
 🚀 Blog Application
-🚀 Portfolio Website
+🚀 Toonhub 3D Website
 🚀 Portfolio Management System
 🚀 BMW Application
-🚀 Apple iPhone Website
+🚀 Apple iPhone 3D Website
 
 ## Contact
 Phone: 03339363871
